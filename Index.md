@@ -1,3 +1,4 @@
-[[Welcome to the openjarvis-ios wiki!|Home - EN#id_ancrage]]
+[[Welcome to the openjarvis-ios wiki!|Home - EN#debut]]
 
-Bienvenue sur le wiki openjarvis-ios!
+[[Bienvenue sur le wiki openjarvis-ios!|Accueil - RF#debut]]
+
